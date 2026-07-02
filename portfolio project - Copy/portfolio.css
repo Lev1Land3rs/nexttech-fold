@@ -1,0 +1,251 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bulletinboard {
+    width: 70%;
+    height: 600px;
+    font-family: 'Arial', sans-serif;
+    background-color: #CC8D46;
+    /* Sky Blue */
+    margin: 0px;
+    padding: 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    border: solid #AE7943 50px;
+    box-shadow: 0px 0px 20px 5px;
+
+
+}
+
+
+h1 {
+    display: inline;
+    margin: 0;
+    margin-bottom: 10px;
+    color: rgb(77, 77, 77);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    box-sizing: border-box;
+
+}
+
+#Typer {
+    width: 240px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    margin: 0;
+}
+
+#myportfolio {
+    text-align: right;
+}
+
+#pensil {
+    width: 75px;
+    height: 20;
+
+
+    transform: scale(1.5);
+    transform: rotate(145deg);
+
+}
+
+.navimg {
+    border: #FDEA7D;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    margin: 0;
+    transition: 0.4s;
+
+}
+
+.navimg:hover {
+
+    border: solid 5px #FDEA7D
+}
+
+#navimage {
+    scale: 50%;
+}
+
+
+
+
+
+#line {
+    display: inline;
+    width: 180px;
+    height: 5px;
+    background-color: #FDEA7D;
+    animation-duration: 2.1s;
+    animation-fill-mode: forwards;
+    animation-name: Lineslide;
+}
+
+.line1 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    height: 10px;
+    width: 200px;
+    margin-top: -10px;
+
+}
+
+.pencil {
+    display: flex;
+    justify-content: center;
+    margin-right: 100px;
+    margin-top: -30px;
+
+    animation-name: Pencilslide;
+    animation-duration: 2.1s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes Pencilslide {
+
+    from {
+        display: flex;
+        justify-content: center;
+        margin-right: 180px;
+        margin-top: -30px;
+
+    }
+
+    to {
+        display: flex;
+        justify-content: center;
+        margin-right: -220px;
+        margin-top: -30px;
+        visibility: hidden;
+    }
+}
+
+
+
+@keyframes Lineslide {
+
+    from {
+        width: 0px;
+
+
+
+
+
+
+    }
+
+    to {
+        width: 200px;
+
+
+
+
+
+
+    }
+
+
+}
+
+
+.Navba {
+
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    height: auto;
+    padding: 2px;
+    align-items: center;
+    margin-left: -35px;
+    display: none;
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+
+.navitem {
+    border: solid black 2px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: auto;
+    padding: 2px;
+    animation: Navba 2s ease forwards;
+}
+.postit1{
+    width: 200px;
+    height: 200px;
+    transform: scale(2);
+    border: solid black 1px;
+    background: url("./Transparent\ post-it.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    margin-top: 250px;
+    display: none;
+
+}
+
+
+@keyframes Navba {
+    from {
+        height: 0;
+        width: 0;
+
+    }
+
+    to {
+        height: 25px;
+        width: 200px;
+
+
+    }
+
+
+}
+
+@keyframes Minimize {
+
+    from {
+        transform: rotate(90deg) scale(1);
+    }
+
+    to {
+        transform: rotate(1080deg) scale(0.001);
+    }
+
+
+}
+
+
+@keyframes Maximize {
+
+    from {
+        transform: rotate(1080deg) scale(0.001);
+    }
+
+    to {
+        transform: rotate(90deg) scale(1);
+    }
+
+
+}
